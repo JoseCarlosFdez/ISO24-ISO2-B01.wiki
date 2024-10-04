@@ -1,3 +1,2 @@
-Reuniones:
-Actas de reuniones:
+Descripción del grupo
 
