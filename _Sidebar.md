@@ -1,1 +1,1 @@
-Acatas de las Reuniones:
+Actas de las Reuniones:
