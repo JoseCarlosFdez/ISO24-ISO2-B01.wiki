@@ -1,0 +1,1 @@
+Aquí apuntaremos como dividiremos el trabajo
