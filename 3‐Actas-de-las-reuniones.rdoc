@@ -7,6 +7,8 @@
 * Javier Garzás Calero
 * Carlos Sánchez Díaz
 * Javier Pardo González
+* Pablo Carbayo Aranda
+
 === Temas tratados:
 * Elegir los roles del equipo	
 * Acordar horario de reuniones
