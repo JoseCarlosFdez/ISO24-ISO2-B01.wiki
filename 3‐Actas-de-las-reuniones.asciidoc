@@ -1,0 +1,20 @@
+= En esta pagina subiremos las actas de las reuniones:
+
+== Acta Reunión 05-10-2024
+=== Temas tratados:
+* Elegir los roles del equipo	
+* Acordar horario de reuniones
+* Enlazar git con Eclipse 
+* Iniciación a Maven
+* Repaso inicial del proyecto a realizar
+
+https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_4-10.docx?d=w53d11357df1f4d07b3065b6b3da9be7e&csf=1&web=1&e=oPZkw8[Acta de la reunión]
+
+== Acta Reunión 14-10-2024
+=== Temas tratados:
+* Informar avances en la clase del viernes 
+* Explicación al nuevo integrante de como trabajamos 
+* Asignación de tareas a realizar y roles que desempeñaremos en la practica 
+* Planificación del proyecto y creación de la agenda 
+
+https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_14-10.docx?d=wecc4a7c45209470db177fa4c366a5c20&csf=1&web=1&e=rwiIQs[Acta de la reunión]
