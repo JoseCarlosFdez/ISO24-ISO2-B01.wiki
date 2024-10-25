@@ -6,10 +6,18 @@ Tendremos un total de 9 Requisitos para implementar:
 > * Caso de Uso: Definir dominios de datos 
 > * Fecha de Inicio: 15/10/2024
 > * Fecha limite: 21/10/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real: 42 Horas
+> > * Coste estimado: 2500 €
+> > * Coste real: 2620 €
 * Iteración 2
 > * Caso de Uso: Elaborar un mapa de activos de datos de la organización 
 > * Fecha de Inicio: 22/10/2024
 > * Fecha limite: 28/10/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real: 
+> > * Coste estimado: 2500 €
+> > * Coste real: 
 * Iteración 3
 > * Caso de Uso: Clasificar los datos en categorías 
 > * Fecha de Inicio: 29/10/2024
