@@ -36,21 +36,13 @@ Tendremos un total de 9 Requisitos para implementar:
 > > * Coste real:
 * Iteración 5
 > * Caso de Uso: Documentar los procesos de negocio en los que se usan esos datos 
-> * Fecha de Inicio: 12/11/2024
-> * Fecha limite: 18/11/2024
+> * Fecha de Inicio: 5/11/2024
+> * Fecha limite: 11/11/2024
 * Iteración 6
 > * Caso de Uso: Identificar quién está implicado en los proyectos de los datos 
-> * Fecha de Inicio: 19/11/2024
-> * Fecha limite: 25/11/2024
+> * Fecha de Inicio: 5/11/2024
+> * Fecha limite: 11/11/2024
 * Iteración 7
 > * Caso de Uso: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico 
-> * Fecha de Inicio: 26/11/2024
-> * Fecha limite: 2/12/2024
-* Iteración 8
-> * Caso de Uso: Describir el ciclo de vida del dato en los sistemas de información de la organización a través del linaje del dato 
-> * Fecha de Inicio: 3/12/2024
-> * Fecha limite: 9/12/2024
-* Iteración 9
-> * Caso de Uso: Permitir compartir y gestionar los permisos de compartición/autorización del uso del dato, con un canal de comunicación entre propietarios y consumidores 
-> * Fecha de Inicio: 10/12/2024
-> * Fecha limite: 16/12/2024
+> * Fecha de Inicio: 12/11/2024
+> * Fecha limite: 18/12/2024
