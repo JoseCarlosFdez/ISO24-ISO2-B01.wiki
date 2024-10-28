@@ -15,9 +15,9 @@ Tendremos un total de 9 Requisitos para implementar:
 > * Fecha de Inicio: 22/10/2024
 > * Fecha limite: 28/10/2024
 > > * Tiempo estimado: 40 Horas
-> > * Tiempo real: 
+> > * Tiempo real: 40 Horas
 > > * Coste estimado: 2500 €
-> > * Coste real: 
+> > * Coste real: 2500 €
 * Iteración 3
 > * Caso de Uso: Clasificar los datos en categorías 
 > * Fecha de Inicio: 29/10/2024
