@@ -22,10 +22,18 @@ Tendremos un total de 9 Requisitos para implementar:
 > * Caso de Uso: Clasificar los datos en categorías 
 > * Fecha de Inicio: 29/10/2024
 > * Fecha limite: 4/11/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real:
+> > * Coste estimado: 2500 €
+> > * Coste real:
 * Iteración 4
 > * Caso de Uso: Identificar y documentar los requisitos de datos 
-> * Fecha de Inicio: 5/11/2024
-> * Fecha limite: 11/11/2024
+> * Fecha de Inicio: 29/10/2024
+> * Fecha limite: 4/11/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real:
+> > * Coste estimado: 2500 €
+> > * Coste real:
 * Iteración 5
 > * Caso de Uso: Documentar los procesos de negocio en los que se usan esos datos 
 > * Fecha de Inicio: 12/11/2024
