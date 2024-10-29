@@ -28,7 +28,7 @@ https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_ucl
 
 == Acta Reunión 28-10-2024
 === Temas tratados:
-*Ver el resultado de la iteración 2 
+* Ver el resultado de la iteración 2 
 * Cambiar la planificación del proyecto 
 * Planificación de los componentes a realizar 
 * Planificación del versionado de los componentes 
