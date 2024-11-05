@@ -35,3 +35,10 @@ https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_ucl
 * Planificación de las iteraciones 3 y 4
 
 https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_28-10.docx?d=w3af7ee02b68b4a769fc482379f7c493c&csf=1&web=1&e=uzwkoJ[Acta de la reunión]
+
+== Acta Reunión 04-11-2024
+=== Temas tratados:
+* Ver el progreso de la iteración 3 y 4 
+* Planificación de las iteraciones 5 y 6
+* Asignación de tareas a realizar y roles que desempeñaremos en la practica
+* Planificación del versionado de los componentes
