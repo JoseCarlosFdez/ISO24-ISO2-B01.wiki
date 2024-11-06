@@ -1,5 +1,7 @@
 Aquí apuntaremos como dividiremos el trabajo.
 
+[Agenda](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/wiki/6‐Computo-de-horas)
+
 Tendremos un total de 9 Requisitos para implementar:
 
 * Iteración 1
