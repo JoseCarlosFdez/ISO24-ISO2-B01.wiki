@@ -1,6 +1,6 @@
 Aquí apuntaremos como dividiremos el trabajo.
 
-[Agenda](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/wiki/6‐Computo-de-horas)
+[Agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/[Agenda.xlsx](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Agenda.xlsx?d=wc9efd53c1a9f4f079458119b43619f8c&csf=1&web=1&e=V7tJHj)?d=wc9efd53c1a9f4f079458119b43619f8c&csf=1&web=1&e=V7tJHj)
 
 Tendremos un total de 9 Requisitos para implementar:
 
