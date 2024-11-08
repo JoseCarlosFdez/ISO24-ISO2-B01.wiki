@@ -36,15 +36,35 @@ Tendremos un total de 9 Requisitos para implementar:
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
-* Iteración 5
-> * Caso de Uso: Documentar los procesos de negocio en los que se usan esos datos 
-> * Fecha de Inicio: 6/11/2024
-> * Fecha limite: 14/11/2024
-* Iteración 6
-> * Caso de Uso: Identificar quién está implicado en los proyectos de los datos 
-> * Fecha de Inicio: 7/11/2024
-> * Fecha limite: 15/11/2024
-* Iteración 7
-> * Caso de Uso: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico 
-> * Fecha de Inicio: 12/11/2024
-> * Fecha limite: 18/12/2024
+* Iteración 4
+> * Caso de Uso: Identificar y documentar los requisitos de datos 
+> * Fecha de Inicio: 30/10/2024
+> * Fecha limite: 5/11/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real:
+> > * Coste estimado: 2500 €
+> > * Coste real:
+* Iteración 4
+> * Caso de Uso: Identificar y documentar los requisitos de datos 
+> * Fecha de Inicio: 30/10/2024
+> * Fecha limite: 5/11/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real:
+> > * Coste estimado: 2500 €
+> > * Coste real:
+* Iteración 4
+> * Caso de Uso: Identificar y documentar los requisitos de datos 
+> * Fecha de Inicio: 30/10/2024
+> * Fecha limite: 5/11/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real:
+> > * Coste estimado: 2500 €
+> > * Coste real:
+* Iteración 4
+> * Caso de Uso: Identificar y documentar los requisitos de datos 
+> * Fecha de Inicio: 30/10/2024
+> * Fecha limite: 5/11/2024
+> > * Tiempo estimado: 40 Horas
+> > * Tiempo real:
+> > * Coste estimado: 2500 €
+> > * Coste real:
