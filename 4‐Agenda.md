@@ -1,4 +1,4 @@
-Aquí apuntaremos como dividiremos el trabajo.
+Aquí calendario que se seguira durante el desarrollo del software.
 
 [Agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Agenda.xlsx?d=wc9efd53c1a9f4f079458119b43619f8c&csf=1&web=1&e=V7tJHj)
 
