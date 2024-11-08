@@ -48,3 +48,15 @@ Tendremos un total de 9 Requisitos para implementar:
 > * Caso de Uso: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico 
 > * Fecha de Inicio: 12/11/2024
 > * Fecha limite: 18/12/2024
+* Iteración 8
+> * Caso de Uso: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico 
+> * Fecha de Inicio: 12/11/2024
+> * Fecha limite: 18/12/2024
+* Iteración 9
+> * Caso de Uso: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico 
+> * Fecha de Inicio: 12/11/2024
+> * Fecha limite: 18/12/2024
+* Iteración 10
+> * Caso de Uso: Describir los datos mediante los metadatos correspondientes a nivel conceptual, lógico y físico 
+> * Fecha de Inicio: 12/11/2024
+> * Fecha limite: 18/12/2024
