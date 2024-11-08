@@ -1,1 +1,1 @@
-Aqui tenenmos que hacer la tabla con las versiones 
+Aqui tenemos que hacer la tabla con las versiones 
