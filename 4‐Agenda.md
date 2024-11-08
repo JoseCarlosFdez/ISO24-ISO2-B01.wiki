@@ -36,7 +36,7 @@ Tendremos un total de 9 Requisitos para implementar:
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
-* Iteración 4
+* Iteración 5
 > * Caso de Uso: Identificar y documentar los requisitos de datos 
 > * Fecha de Inicio: 30/10/2024
 > * Fecha limite: 5/11/2024
@@ -44,7 +44,7 @@ Tendremos un total de 9 Requisitos para implementar:
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
-* Iteración 4
+* Iteración 6
 > * Caso de Uso: Identificar y documentar los requisitos de datos 
 > * Fecha de Inicio: 30/10/2024
 > * Fecha limite: 5/11/2024
@@ -52,15 +52,7 @@ Tendremos un total de 9 Requisitos para implementar:
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
-* Iteración 4
-> * Caso de Uso: Identificar y documentar los requisitos de datos 
-> * Fecha de Inicio: 30/10/2024
-> * Fecha limite: 5/11/2024
-> > * Tiempo estimado: 40 Horas
-> > * Tiempo real:
-> > * Coste estimado: 2500 €
-> > * Coste real:
-* Iteración 4
+* Iteración 7
 > * Caso de Uso: Identificar y documentar los requisitos de datos 
 > * Fecha de Inicio: 30/10/2024
 > * Fecha limite: 5/11/2024
