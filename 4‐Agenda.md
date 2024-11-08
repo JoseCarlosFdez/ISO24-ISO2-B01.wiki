@@ -21,41 +21,41 @@ Tendremos un total de 9 Requisitos para implementar:
 > > * Coste estimado: 2500 €
 > > * Coste real: 2500 €
 * Iteración 3
-> * Caso de Uso: Clasificar los datos en categorías 
+> * Caso de Uso: Componente 1 
 > * Fecha de Inicio: 29/10/2024
-> * Fecha limite: 4/11/2024
+> * Fecha limite: 5/11/2024
 > > * Tiempo estimado: 40 Horas
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
 * Iteración 4
-> * Caso de Uso: Identificar y documentar los requisitos de datos 
+> * Caso de Uso: Componente 2
 > * Fecha de Inicio: 30/10/2024
-> * Fecha limite: 5/11/2024
+> * Fecha limite: 6/11/2024
 > > * Tiempo estimado: 40 Horas
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
 * Iteración 5
-> * Caso de Uso: Identificar y documentar los requisitos de datos 
-> * Fecha de Inicio: 30/10/2024
-> * Fecha limite: 5/11/2024
+> * Caso de Uso: Componente 3 
+> * Fecha de Inicio: 6/11/2024
+> * Fecha limite: 12/11/2024
 > > * Tiempo estimado: 40 Horas
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
 * Iteración 6
-> * Caso de Uso: Identificar y documentar los requisitos de datos 
-> * Fecha de Inicio: 30/10/2024
-> * Fecha limite: 5/11/2024
+> * Caso de Uso: Componente 4
+> * Fecha de Inicio: 7/11/2024
+> * Fecha limite: 13/11/2024
 > > * Tiempo estimado: 40 Horas
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
 > > * Coste real:
 * Iteración 7
-> * Caso de Uso: Identificar y documentar los requisitos de datos 
-> * Fecha de Inicio: 30/10/2024
-> * Fecha limite: 5/11/2024
+> * Caso de Uso: Componente 5
+> * Fecha de Inicio: 13/11/2024
+> * Fecha limite: 19/11/2024
 > > * Tiempo estimado: 40 Horas
 > > * Tiempo real:
 > > * Coste estimado: 2500 €
