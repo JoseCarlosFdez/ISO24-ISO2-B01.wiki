@@ -2,28 +2,40 @@
 ***
 # Componenetes V 1.0.0      Issues
 ***
-# Componente 1: `c.d.u 3`  https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/2
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/3 
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/4 
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/5 
+# Componente 1: `c.d.u 3`  https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/12
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/13 
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/14 
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/15
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/16 
  
 ***
-# Componente 2: `c.d.u 4` https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/6 
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/7 
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/8
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/9
+# Componente 2: `c.d.u 4`  
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/17 
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/18
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/19
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/20
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/21
 
 ***
-# Componente 3: `c.d.u 5` https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/10
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/11
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/12
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/13
+# Componente 3: `c.d.u 5` 
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/22
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/23
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/24
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/25
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/26
 
 ***
-# Componente 4: `c.d.u 6`https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/14
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/15
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/16
-https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/17
+# Componente 4: `c.d.u 6`
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/27
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/28
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/29
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/30
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/31
+
 
 ***
-# Componente 5: `c.d.u 7`
+# Componente 5: `c.d.u 7` https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/32
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/33
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/34
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/35
+https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/36
