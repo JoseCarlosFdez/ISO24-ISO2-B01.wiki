@@ -30,7 +30,7 @@ Tendremos un total de 7 Requisitos para implementar:
 > > * Coste real:
 > * Requisito: Componente 2
 > * Fecha de Inicio: 30/10/2024
-> * Fecha limite: 6/11/2024
+> * Fecha limite: 7/11/2024
 > > * Tiempo estimado: 40 Horas
 > > * Tiempo real: 40 Horas
 > > * Coste estimado: 2500 €
