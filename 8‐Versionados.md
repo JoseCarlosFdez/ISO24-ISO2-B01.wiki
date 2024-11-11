@@ -1,13 +1,13 @@
 
 ***
-Componenetes                    V 1.0.0
+# Componenetes V 1.0.0      Issues
 ***
-Componente 1                    c.d.u 3   
+# Componente 1: `c.d.u 3`   
 ***
-Componente 2                    c.d.u 4
+# Componente 2: `c.d.u 4`
 ***
-Componente 3                    c.d.u 5
+# Componente 3: `c.d.u 5`
 ***
-Componente 4                    c.d.u 6
+# Componente 4: `c.d.u 6`
 ***
-Componente 5                    c.d.u 7
+# Componente 5: `c.d.u 7`
