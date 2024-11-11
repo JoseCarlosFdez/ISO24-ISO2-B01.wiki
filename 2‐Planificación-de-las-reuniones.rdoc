@@ -18,7 +18,13 @@ Reuniones:
 * Planificación de las iteraciones 3 y 4 
 = Lunes 4 de noviembre de 2024 a las 19:00
  Temas a tratar:
-* Ver el resultado de la iteración 3 y 4 
+* Ver el progreso de la iteración 3 y 4 
 * Planificación de las iteraciones 5 y 6
+* Asignación de tareas a realizar y roles que desempeñaremos en la practica
+* Planificación del versionado de los componentes
+= Lunes 11 de noviembre de 2024 a las 19:00
+ Temas a tratar:
+* Ver el resultado de la iteración 3, 4
+* Ver el progreso de la iteración 5 y 6 
 * Asignación de tareas a realizar y roles que desempeñaremos en la practica
 * Planificación del versionado de los componentes
