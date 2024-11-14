@@ -46,7 +46,7 @@ https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_ucl
 https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_4-11.docx?d=w3beb048652104aa4a97b78309212648f&csf=1&web=1&e=sFYb8h[Acta de la reunión]
 
 == Acta Reunión 11-11-2024
- === Temas tratados:
+=== Temas tratados:
 * Ver el resultado de la iteración 3, 4
 * Ver el progreso de la iteración 5 y 6 
 * Asignación de tareas a realizar y roles que desempeñaremos en la practica
