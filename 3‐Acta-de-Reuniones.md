@@ -129,7 +129,7 @@ Para calcular el coste por hora que suponía cada etapa se cogieron los mismos d
 - Implementador: 30€/hora  
 - Tester: 20€/hora  
 
-Para calcualr el coste de etapa tomaremos el tiempo que tardamos en hacer cada etapa (calculado en la [Reunión 1]())
+Para calcualr el coste de etapa tomaremos el tiempo que tardamos en hacer cada etapa (calculado en la [Reunión 1](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/wiki/3‐Acta-de-Reuniones#reunión-1-14-10-2024))
 Coste por etapa: 
 - Requisitos: 4h = 400€ 
 - Análisis: 12h = 1080€ 
