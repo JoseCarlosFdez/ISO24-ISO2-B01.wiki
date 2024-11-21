@@ -2,7 +2,7 @@
 
 [Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_4-10.docx?d=w53d11357df1f4d07b3065b6b3da9be7e&csf=1&web=1&e=oPZkw8)
 
-# Planificación de la reunión:
+# Planificación de la reunión
 1. Elegir los roles del equipo	
 2. Acordar horario de reuniones
 3. Enlazar git con Eclipse 
@@ -89,13 +89,13 @@ Se hizo la primera planificación del proyecto, donde realizaríamos un total de
 
 [Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_21-10.docx?d=w292f1753db1a446e986ef08027e3c402&csf=1&web=1&e=ETbfgN)
 
-## Planificación de la reunión:
+## Planificación de la reunión
 1. Ver el resultado de la iteración 1 
 2. Planificación de la siguiente iteración 2 
 3. Asignación del coste a cada etapa de desarrollo.
 4. Cálculo del coste estimado de las iteraciones 1, 2 y del coste real de la iteración 1 
 
-## Participantes: 
+## Participantes
 - José Carlos Fernández Verdejo 
 - Ángel García Lopezlira 
 - Javier Garzás Calero 
@@ -147,14 +147,14 @@ Para calcular estos costes se ha creado un [Excel](https://pruebasaluuclm-my.sha
 
 [Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_28-10.docx?d=w3af7ee02b68b4a769fc482379f7c493c&csf=1&web=1&e=uzwkoJ)
 
-## Planificación de la reunión:
+## Planificación de la reunión
 1. Ver el resultado de la iteración 2 
 2. Cambiar la planificación del proyecto 
 3. Planificación de los componentes a realizar y errores hallados
 4. Planificación del versionado de los componentes 
 5. Planificación de las iteraciones 3 y 4 
 
-## Participantes: 
+## Participantes
 - José Carlos Fernández Verdejo 
 - Ángel García Lopezlira 
 - Javier Garzás Calero 
@@ -224,12 +224,12 @@ Iteración 4 (Componente 2)
 
 [Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_4-11.docx?d=w3beb048652104aa4a97b78309212648f&csf=1&web=1&e=sFYb8h)
 
-## Planificación de la reunión:
+## Planificación de la reunión
 1. Ver el progreso de la iteración 3 y 4 
 2. Replanificación del versionado de los componentes 
 3. Planificación de las iteraciones 5 y 6
 
-## Participantes: 
+## Participantes
 - José Carlos Fernández Verdejo 
 - Ángel García Lopezlira 
 - Javier Garzás Calero 
@@ -294,7 +294,7 @@ Iteración 6 (Componente 4)
 5. Rediseño de las ramas del proyecto 
 6. Planificación de la iteración 7 
 
-## Participantes: 
+## Participantes
 - José Carlos Fernández Verdejo
 - Ángel García Lopezlira
 - Javier Garzás Calero
@@ -345,12 +345,12 @@ Iteración 7 (Componente 5)
 
 [Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_18-11.docx?d=we78c22f980134dc7bd253d1860e3ae4b&csf=1&web=1&e=1ropXe)
 
-## Planificación de la reunión:
+## Planificación de la reunión
 1. Ver el progreso de la iteración 7
 2. Pausa del proyecto hasta la próxima reunión
 3. Creación de una entrada de la wiki nueva
 
-## Participantes:
+## Participantes
 - José Carlos Fernández Verdejo
 - Ángel García Lopezlira
 - Javier Garzás Calero
