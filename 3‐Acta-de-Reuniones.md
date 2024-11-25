@@ -369,6 +369,77 @@ En base a esta última reunión se ha decidido por el momento no continuar con l
 
 ## 3. Creación de una entrada de la wiki nueva
 
-En la reunión se optó por crear una página en la wiki donde se haga el seguimiento semanal del proyecto mostrando los avances que ha ido teniendo y los posibles obstáculos o fallos que se han detectado en el transcurso de este
-. 
+En la reunión se optó por crear una página en la wiki donde se haga el seguimiento semanal del proyecto mostrando los avances que ha ido teniendo y los posibles obstáculos o fallos que se han detectado en el transcurso de este. 
 Finalmente, se ha optado por actualizar esta misma página añadiendo los avances semanales del proyecto.
+
+# Reunión 7 (25-11-2024)
+
+[Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_25-11.docx?d=w4a995ecb2a694118a646cabc80927d5f&csf=1&web=1&e=IfjOeJ)
+
+## Planificación de la reunión
+1. Reestructuración del proyecto en Maven
+2. Uso de las funcionalidades de gestión de proyectos en Visual Paradigm
+3. Replanificación del proyecto
+4. Asignación de tareas para la iteración 8
+5. Asignación de grupos y problemas para la parte de testing
+
+## Participantes
+- José Carlos Fernández Verdejo
+- Ángel García Lopezlira
+- Javier Garzás Calero
+- Carlos Sánchez Díaz
+- Javier Pardo González
+- Pablo Carbayo Aranda
+- Daniel Medina Negrete 
+
+## 1. Reestructuración del proyecto en Maven
+
+Como se dijo en la última reunión, en la última clase pudimos enseñar el proyecto al profesor Ismael Caballero para que nos diese un feedback de cómo íbamos.
+Así, el problema principal del proyecto es que no estaba hecho el proyecto en Maven, por lo que entre la clase (viernes) y esta reunión (lunes) se procedió a hacer una reestructuración del proyecto creándolo como un proyecto Maven (para ambos sistemas). A partir de estos proyectos se generaron los submódulos Maven que corresponden a cada uno de los componentes.
+
+Se creará el submódulo Maven correspondiente al componente que se tenga que realizar en la iteración una vez esta haya comenzado.
+
+## 2. Uso de las funcionalidades de gestión de proyectos en Visual Paradigm
+
+Otro error que descubrimos en la última clase es que no estábamos usando las funcionalidades de gestión de proyectos en Visual Paradigm, donde se puede colocar en que iteración se encuentra el proyecto, fase (elaboración, construcción…), disciplina (requisitos, análisis y diseño…), etc.
+Se modificaron algunos de los archivos .vpp rellenando esta información (por lo que las fechas de modificación se han visto afectadas). A partir de esta iteración se tendrá en cuenta esta funcionalidad y se hará en la fase correspondiente.
+Además, por cada componente se tendrá un único archivo .vpp.
+
+## 3. Replanificación del proyecto
+
+Con todos los problemas mencionados anteriormente, se ha optado por hacer una nueva planificación del proyecto, añadiendo 2 iteraciones más, lo que supone que el proyecto ahora finalice en la semana del 9 de diciembre. Esta planificación se puede ver modificada en un futuro si surgen nuevos problemas.
+
+## 4. Asignación de tareas para la iteración 8
+
+Se realizó la planificación de la siguiente iteración, que comenzaría el martes 26-11-2024 y finalizaría el lunes 02-12-2024, las asignaciones fueron:
+
+Iteración 7 (Componente 5)
+ - Requisitos: **Javier Pardo González**
+   - Plazo hasta el martes [26/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/38)
+ - Análisis: **Carlos Sánchez Díaz** y **Ángel García Lopezlira**
+   - Plazo hasta el miércoles [27/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/39)
+ - Diseño: **Javier Garzás Calero** y **José Carlos Fernández Verdejo** 
+   - Plazo hasta el jueves [28/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/40)
+ - Implementación: **Daniel Medina Negrete**
+   - Plazo hasta el viernes [29/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/41)
+ - Pruebas: **Pablo Carbayo Aranda** 
+   - Plazo hasta el lunes [02/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/42)
+
+
+## 5. Asignación de grupos y problemas para la parte de testing
+
+Por otro lado, se han creado los grupos y se han asignado los problemas de testing a realizar.
+
+Grupo 1: Javier Pardo González y Carlos Sánchez Díaz -> Problema 1
+
+Grupo 2: Ángel García Lopezlira y José Carlos Fernández Verdejo -> Problema 2
+
+Grupo 3: Pablo Carbayo Aranda, Daniel Medina Negrete y Javier Garzás Calero -> Problema 3
+
+También se ha optado por realizar cada una de las tres actividades por semana, es decir:
+
+-Semana del 25 de noviembre: Implementación
+
+-Semana del 2 de diciembre: Casos de prueba (teórico)
+
+-Semana del 9 de diciembre: Implementación de los casos de prueba
