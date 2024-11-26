@@ -415,15 +415,15 @@ Se realizó la planificación de la siguiente iteración, que comenzaría el mar
 
 Iteración 7 (Componente 5)
  - Requisitos: **Javier Pardo González**
-   - Plazo hasta el martes [26/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/38)
+   - Plazo hasta el martes [26/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/45)
  - Análisis: **Carlos Sánchez Díaz** y **Ángel García Lopezlira**
-   - Plazo hasta el miércoles [27/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/39)
+   - Plazo hasta el miércoles [27/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/46)
  - Diseño: **Javier Garzás Calero** y **José Carlos Fernández Verdejo** 
-   - Plazo hasta el jueves [28/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/40)
+   - Plazo hasta el jueves [28/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/47)
  - Implementación: **Daniel Medina Negrete**
-   - Plazo hasta el viernes [29/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/41)
+   - Plazo hasta el viernes [29/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/48)
  - Pruebas: **Pablo Carbayo Aranda** 
-   - Plazo hasta el lunes [02/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/42)
+   - Plazo hasta el lunes [02/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/49)
 
 
 ## 5. Asignación de grupos y problemas para la parte de testing
