@@ -413,7 +413,7 @@ Con todos los problemas mencionados anteriormente, se ha optado por hacer una nu
 
 Se realizó la planificación de la siguiente iteración, que comenzaría el martes 26-11-2024 y finalizaría el lunes 02-12-2024, las asignaciones fueron:
 
-Iteración 7 (Componente 5)
+Iteración 8 (Componente 6)
  - Requisitos: **Javier Pardo González**
    - Plazo hasta el martes [26/11/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/45)
  - Análisis: **Carlos Sánchez Díaz** y **Ángel García Lopezlira**
@@ -443,3 +443,45 @@ También se ha optado por realizar cada una de las tres actividades por semana, 
 -Semana del 2 de diciembre: Casos de prueba (teórico)
 
 -Semana del 9 de diciembre: Implementación de los casos de prueba
+
+# Reunión 8 (02-12-2024)
+
+[Acta de la reunión](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/josecarlos_fdez2_alu_uclm_es/Documents/ISO%202/Actas%20Reuniones/ActaReunion_2-12.docx?d=w163f8f17fb0d4c98865975c4c39dd5e9&csf=1&web=1&e=RynuHg)
+
+## Planificación de la reunión
+1. Ver el estado de la iteración 8
+2. Asignación de tareas para la iteración 9
+3. Asignación de grupos para los casos de prueba de la parte de testing
+
+## Participantes
+- José Carlos Fernández Verdejo
+- Ángel García Lopezlira
+- Carlos Sánchez Díaz
+- Javier Pardo González
+- Pablo Carbayo Aranda
+- Daniel Medina Negrete 
+
+## 1. Ver el estado de la iteración 8
+## 2. Asignación de tareas para la iteración 9
+
+Se realizó la planificación de la siguiente iteración, que comenzaría el martes 03-12-2024 y finalizaría el martes 10-12-2024, las asignaciones fueron:
+
+Iteración 9 (Componente 7)
+ - Requisitos: **Pablo Carbayo Aranda**
+   - Plazo hasta el martes [03/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/50)
+ - Análisis: **Carlos Sánchez Díaz** y **Javier Pardo González** 
+   - Plazo hasta el miércoles [04/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/51)
+ - Diseño: **Javier Garzás Calero** y **Ángel García Lopezlira**
+   - Plazo hasta el jueves [05/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/52)
+ - Implementación: **José Carlos Fernández Verdejo** 
+   - Plazo hasta el lunes [09/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/53)
+ - Pruebas: **Daniel Medina Negrete**
+   - Plazo hasta el martes [10/12/2024](https://github.com/JoseCarlosFdez/ISO24-ISO2-B01/issues/54)
+
+
+## 3. Asignación de grupos para los casos de prueba de la parte de testing
+
+Asignación de grupos para realizar los casos de prueba:
+Grupo 1: Problema 2
+Grupo 2: Problema 3
+Grupo 3: Problema 1
