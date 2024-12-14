@@ -1,2 +1,0 @@
-Empezamos a trabajar iteración por iteración. Nos dimos cuenta del error y lo cambiamos a trabajar por componentes y de forma que realizamos dos componentes de forma paralela, por ejemplo el componente 1 lo empezamos el lunes con los requisitos y el componente 2 lo empezamos el martes. estuvimos trabajando dos semanas así hasta que nos dimos cuenta que estábamos trabajando mal otra vez porque debíamos trabajar con dos ramas distintas, una para cliente y otra para el servidor.
-El componente 5 lo empezamos a trabajar de la forma de que hemos planeado.
