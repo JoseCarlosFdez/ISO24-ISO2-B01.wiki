@@ -10,6 +10,9 @@
 ### Carlos Sánchez Díaz
 >Creo que he cumplido con los trabajos del laboratorio, esforzándome por hacerlo lo mejor posible. La ayuda de mis compañeros fue clave para facilitar las tareas. Con cada clase fui aprendiendo a hacer las cosas de manera más correcta. Por ello, considero que merezco una nota entre 7,5 y 8.
 ### Javier Pardo González
+>Al principio no pude participar como me hubiera gustado debido a unos problemas personales que tuve, y eso hizo que me costara adaptarme y entender el proyecto en un inicio. Sin embargo, poco a poco fui comprendiendo mejor las tareas y entendiendo las cosas que había que hacer. Con el tiempo, logré mejorar y aportar de manera más constante. 
+>El equipo ha trabajado muy bien, demostrando gran organización y compromiso, y creo que el coordinador en nuestro caso José Carlos ha hecho muy buen trabajo organizando todo y estando atento de todas las cosas que faltaban o no despistabamos. 
+>Aun así, siento que podría haberme involucrado más y haber aportado más al equipo, por lo que considero que mi nota debería estar entre un 6 y un 8.
 ### Pablo Carbayo Aranda
 El trabajo como equipo considero que ha sido bastante bueno. Todos hemos puesto de nuestra parte para sacar hacia delante el proyectoy poder obtar a una buena nota. La asignatura como tal está muy bien enfocada, sobre todo la parte de laboratorio al mostrarnos cómo realmente es el flujo de trabajo en un entorno laboral. Bajo mi criterio, la nota que nos merecemos está entre el 7-8.
 ### Daniel Medina Negrete
