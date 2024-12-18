@@ -28,3 +28,21 @@ Reuniones:
 * Ver el progreso de la iteración 5 y 6 
 * Asignación de tareas a realizar y roles que desempeñaremos en la practica
 * Planificación del versionado de los componentes
+= Lunes 18 de noviembre de 2024 a las 19:00
+ Temas a tratar:
+* Ver el progreso de la iteración 7
+* Pausa del proyecto hasta la próxima reunión
+* Creación de una entrada de la wiki nueva
+= Lunes 25 de noviembre de 2024 a las 19:00
+ Temas a tratar:
+* Reestructuración del proyecto en Maven
+* Uso de las funcionalidades de gestión de proyectos en Visual Paradigm
+* Replanificación del proyecto
+* Asignación de tareas para la iteración 8
+* Asignación de grupos y problemas para la parte de testing
+
+= Lunes 02 de diciembre de 2024 a las 19:00
+ Temas a tratar:
+* Ver el estado de la iteración 8
+* Asignación de tareas para la iteración 9
+* Asignación de grupos para los casos de prueba de la parte de testing
