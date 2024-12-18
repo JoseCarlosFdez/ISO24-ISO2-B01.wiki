@@ -11,6 +11,7 @@
 >Creo que he cumplido con los trabajos del laboratorio, esforzándome por hacerlo lo mejor posible. La ayuda de mis compañeros fue clave para facilitar las tareas. Con cada clase fui aprendiendo a hacer las cosas de manera más correcta. Por ello, considero que merezco una nota entre 7,5 y 8.
 ### Javier Pardo González
 ### Pablo Carbayo Aranda
+El trabajo como equipo considero que ha sido bastante bueno. Todos hemos puesto de nuestra parte para sacar hacia delante el proyectoy poder obtar a una buena nota. La asignatura como tal está muy bien enfocada, sobre todo la parte de laboratorio al mostrarnos cómo realmente es el flujo de trabajo en un entorno laboral. Bajo mi criterio, la nota que nos merecemos está entre el 7-8.
 ### Daniel Medina Negrete
 
 
