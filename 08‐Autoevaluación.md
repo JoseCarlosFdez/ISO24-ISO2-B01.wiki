@@ -7,7 +7,7 @@
 ### Ángel García Lopezlira
 > Si bien muchas veces me he podido sentir abrumado y agobiado por la magnitud del proyecto, la cantidad de pequeñas cosas que había que realizar semanalmente y tras numerosos errores cometidos por falta de experiencia en un proyecto así, con el paso de las semanas he sentido que iba mejorando. Lo importante ha sido sobretodo sobreponerse a los fallos que hemos ido teniendo y saber corregirlos, además he aprendido mucho a organizarme con otras personas involucradas, además de mantener una regularidad durante todo el curso.
 > Como grupo hemos desempeñado un buen papel y nos hemos coordinado bien a pesar de ser uno más en comparación con otros grupos.
-> Finalmente, creo que merezco una nota entre 7 y 8.
+> Finalmente, creo que merezco una nota entre 7 y 7,5.
 ### Javier Garzás Calero
 > He desempeñado un buen papel dentro del equipo, es verdad que al principio tuvimos numerosos errores, pero gracias a la coordinación del equipo los supimos solucionar todo, en cuanto a mi trabajo personal creo que he cumplido bien con mi papel aunque como todo he tenido algún desliz pero siempre se ha solucionado intentando tener todo en las horas acordadas, en cuanto al equipo creo que son todos muy buenos trabajando y destacar al coordinador que ha hecho un trabajo increíble. creo que me merezco una nota entre el 7 y 9
 ### Carlos Sánchez Díaz
