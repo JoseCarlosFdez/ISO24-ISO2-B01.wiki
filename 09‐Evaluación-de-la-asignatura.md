@@ -1,1 +1,0 @@
-Evaluación de lo que hemos aprendido, como hemos mejorado como ingenieros software y una aproximación de lo que deberíamos de sacar
