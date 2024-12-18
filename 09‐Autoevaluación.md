@@ -6,6 +6,7 @@
 > Con todo esto yo creo q me merezco entre un 6 y un 8 de nota.
 ### Ángel García Lopezlira
 ### Javier Garzás Calero
+> He desempeñado un buen papel dentro del equipo, es verdad que al principio tuvimos numerosos errores, pero gracias a la coordinación del equipo los supimos solucionar todo, en cuanto a mi trabajo personal creo que he cumplido bien con mi papel aunque como todo he tenido algún desliz pero siempre se ha solucionado intentando tener todo en las horas acordadas, en cuanto al equipo creo que son todos muy buenos trabajando y destacar al coordinador que ha hecho un trabajo increible. creo que me merezco una nota entre el 7 y 9
 ### Carlos Sánchez Díaz
 ### Javier Pardo González
 ### Pablo Carbayo Aranda
