@@ -3,10 +3,13 @@
 ### José Carlos Fernández Verdejo
 > Pienso que he hecho un buen trabajo como coordinador y colaborador del trabajo y pienso que he ido mejorando con el tiempo ya que empecé sin saber como ser un buen coordinador y finalmente creo que he hecho un buen papel.
 > Mi opinión sobre el equipo es buena ya que hemos aprendido de los errores en todo momento y hemos trabajado de manera muy organizada.
-> Con todo esto yo creo q me merezco entre un 6 y un 8 de nota.
+> Con todo esto yo creo que me merezco entre un 6 y un 8 de nota.
 ### Ángel García Lopezlira
+> Si bien muchas veces me he podido sentir abrumado y agobiado por la magnitud del proyecto, la cantidad de pequeñas cosas que había que realizar semanalmente y tras numerosos errores cometidos por falta de experiencia en un proyecto así, con el paso de las semanas he sentido que iba mejorando. Lo importante ha sido sobretodo sobreponerse a los fallos que hemos ido teniendo y saber corregirlos, además he aprendido mucho a organizarme con otras personas involucradas, además de mantener una regularidad durante todo el curso.
+> Como grupo hemos desempeñado un buen papel y nos hemos coordinado bien a pesar de ser uno más en comparación con otros grupos.
+> Finalmente, creo que merezco una nota entre 7 y 8.
 ### Javier Garzás Calero
-> He desempeñado un buen papel dentro del equipo, es verdad que al principio tuvimos numerosos errores, pero gracias a la coordinación del equipo los supimos solucionar todo, en cuanto a mi trabajo personal creo que he cumplido bien con mi papel aunque como todo he tenido algún desliz pero siempre se ha solucionado intentando tener todo en las horas acordadas, en cuanto al equipo creo que son todos muy buenos trabajando y destacar al coordinador que ha hecho un trabajo increible. creo que me merezco una nota entre el 7 y 9
+> He desempeñado un buen papel dentro del equipo, es verdad que al principio tuvimos numerosos errores, pero gracias a la coordinación del equipo los supimos solucionar todo, en cuanto a mi trabajo personal creo que he cumplido bien con mi papel aunque como todo he tenido algún desliz pero siempre se ha solucionado intentando tener todo en las horas acordadas, en cuanto al equipo creo que son todos muy buenos trabajando y destacar al coordinador que ha hecho un trabajo increíble. creo que me merezco una nota entre el 7 y 9
 ### Carlos Sánchez Díaz
 >Creo que he cumplido con los trabajos del laboratorio, esforzándome por hacerlo lo mejor posible. La ayuda de mis compañeros fue clave para facilitar las tareas. Con cada clase fui aprendiendo a hacer las cosas de manera más correcta. Por ello, considero que merezco una nota entre 7,5 y 8.
 ### Javier Pardo González
