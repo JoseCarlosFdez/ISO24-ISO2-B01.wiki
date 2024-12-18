@@ -16,8 +16,8 @@
 ### Pablo Carbayo Aranda
 >El trabajo como equipo considero que ha sido bastante bueno. Todos hemos puesto de nuestra parte para sacar hacia delante el proyectoy poder obtar a una buena nota. La asignatura como tal está muy bien enfocada, sobre todo la parte de laboratorio al mostrarnos cómo realmente es el flujo de trabajo en un entorno laboral. Bajo mi criterio, la nota que nos merecemos está entre el 7-8.
 ### Daniel Medina Negrete
->Aun habiendo sido el ultimo componente del grupo en incorporarme he sido muy bien recibido por todos y me han ayudado en todo lo que he necesitado para ponerme al día en todo lo que necesitaba, tanto en los trabajos como en las asignaturas
-> Durante el trabajo hemos sabido adaptarnos a los cambios que hemos ido detectando semana tras semana y en general todos los plazos y tareas que se han asignado a cada uno de los integrantes del grupo se han realizado en tiempo y forma, por lo que creo que la nota que nos merecemos es entre un 8,5 y 9
+>Aun habiendo sido el ultimo componente del grupo en incorporarme he sido muy bien recibido por todos y me han ayudado en todo lo que he necesitado para ponerme al día en todo lo que necesitaba, tanto en los trabajos como en las asignaturas. 
+>Durante el trabajo hemos sabido adaptarnos a los cambios que hemos ido detectando semana tras semana y en general todos los plazos y tareas que se han asignado a cada uno de los integrantes del grupo se han realizado en tiempo y forma, por lo que creo que la nota que nos merecemos es entre un 8,5 y 9
 
 ## Evaluación como grupo
 
