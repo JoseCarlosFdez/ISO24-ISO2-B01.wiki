@@ -8,6 +8,7 @@
 ### Javier Garzás Calero
 > He desempeñado un buen papel dentro del equipo, es verdad que al principio tuvimos numerosos errores, pero gracias a la coordinación del equipo los supimos solucionar todo, en cuanto a mi trabajo personal creo que he cumplido bien con mi papel aunque como todo he tenido algún desliz pero siempre se ha solucionado intentando tener todo en las horas acordadas, en cuanto al equipo creo que son todos muy buenos trabajando y destacar al coordinador que ha hecho un trabajo increible. creo que me merezco una nota entre el 7 y 9
 ### Carlos Sánchez Díaz
+>Creo que he cumplido con los trabajos del laboratorio, esforzándome por hacerlo lo mejor posible. La ayuda de mis compañeros fue clave para facilitar las tareas. Con cada clase fui aprendiendo a hacer las cosas de manera más correcta. Por ello, considero que merezco una nota entre 7,5 y 8.
 ### Javier Pardo González
 ### Pablo Carbayo Aranda
 ### Daniel Medina Negrete
