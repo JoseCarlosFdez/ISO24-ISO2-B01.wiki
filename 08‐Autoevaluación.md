@@ -32,6 +32,7 @@
 > Por todos estos puntos y por el estado actual del repositorio y los referentes a los de pruebas creemos que nuestra nota final debería oscilar entre 8 y 9
 
 ## Evaluación de la asignatura
+> Como asignatura creemos que ha sido muy importante ya que nos ha enseñado la metodología de programación que muy probablemente nos encontremos en nuestro futuro laboral. Además aun no habiendo tocando nada de código, creemos que como próximos ingenieros informáticos hemos dado un paso adelante en la generación de código limpio y modular
 
 ## Consejos
 * > Un punto que creemos que seria importante haberlo conocido desde el principio de la practica es la forma de gestionar los diferentes sistemas y la estructura de proyecto básica, este punto ha sido uno de los que más cambios en la metodología nos ha demandado. Si desde el primer momento hubiéramos sabido que el proyecto se debería llevar como dos ramas, uno para cliente y otro para servidor y que cada rama representa un proyecto Maven habríamos llevado el proyecto de la manera deseada durante más iteraciones
