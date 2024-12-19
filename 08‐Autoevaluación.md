@@ -23,13 +23,13 @@
 >Durante el trabajo he sabido adaptarme a los cambios que han ido surgiendo semana tras semana por algún fallo de entendimiento o error a la hora de gestionar el control de versiones, y a la hora de trabajar en las fases he cumplido todos los plazos y tareas que se me han asignado realizado en tiempo y forma, por lo que creo que la nota que merezco es entre un 8 y 9
 
 ## Evaluación como grupo
->Como grupo hemos sabido gestionar las tareas siempre cumpliendo con los plazos que se establecían en la reunión semanal, al igual que hemos realizado rotaciones para que no siempre tuviéramos la misma fase.
+> Como grupo hemos sabido gestionar las tareas siempre cumpliendo con los plazos que se establecían en la reunión semanal, al igual que hemos realizado rotaciones para que no siempre tuviéramos la misma fase.
 
 > Tambien como equipo hemos sabido delegar tareas (sobre todo en los apartados de teoría), esto pasaba porque no siempre estábamos todos disponibles por distintas casuísticas (diferentes horarios, asignaturas o situaciones familiares), lo cual como equipo creemos ha sido un punto positivo y nos permitía tener total seguridad en que el trabajo iba a salir adelante.
 
-> como ya hemos hablado todos en nuestros apartados de evaluación personal, unas de las cosas que nos ha seguido durante la realización del trabajo y de las sesiones del laboratorio, ha sido la modificación de la arquitectura del desarrollo, lo que hemos sabido llevar adecuadamente y elaborándolo como equipo, aportando cada uno nuestras ideas individuales para poder gestionar este repositorio de la mejor manera posible.
+> Como ya hemos hablado todos en nuestros apartados de evaluación personal, unas de las cosas que nos ha seguido durante la realización del trabajo y de las sesiones del laboratorio, ha sido la modificación de la arquitectura del desarrollo, lo que hemos sabido llevar adecuadamente y elaborándolo como equipo, aportando cada uno nuestras ideas individuales para poder gestionar este repositorio de la mejor manera posible.
 
-> por todos estos puntos y por el estado actual del repositorio y los referentes a los de pruebas creemos que nuestra nota final debería oscilar entre 8 y 9
+> Por todos estos puntos y por el estado actual del repositorio y los referentes a los de pruebas creemos que nuestra nota final debería oscilar entre 8 y 9
 
 ## Evaluación de la asignatura
 
