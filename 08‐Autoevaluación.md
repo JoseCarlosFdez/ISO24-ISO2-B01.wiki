@@ -3,7 +3,7 @@
 ### José Carlos Fernández Verdejo
 > Pienso que he hecho un buen trabajo como coordinador y colaborador del trabajo y pienso que he ido mejorando con el tiempo ya que empecé sin saber como ser un buen coordinador y finalmente creo que he hecho un buen papel.
 > Mi opinión sobre el equipo es buena ya que hemos aprendido de los errores en todo momento y hemos trabajado de manera muy organizada.
-> Con todo esto yo creo que me merezco entre un 6 y un 8 de nota.
+> Con todo esto yo creo que me merezco entre un 7 y un 8 de nota.
 ### Ángel García Lopezlira
 > Si bien muchas veces me he podido sentir abrumado y agobiado por la magnitud del proyecto, la cantidad de pequeñas cosas que había que realizar semanalmente y tras numerosos errores cometidos por falta de experiencia en un proyecto así, con el paso de las semanas he sentido que iba mejorando. Lo importante ha sido sobre todo sobreponerse a los fallos que hemos ido teniendo y saber corregirlos, además he aprendido mucho a organizarme con otras personas involucradas, además de mantener una regularidad durante todo el curso.
 > Como grupo hemos desempeñado un buen papel y nos hemos coordinado bien a pesar de ser uno más en comparación con otros grupos.
